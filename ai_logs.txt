@@ -1,0 +1,7 @@
+--- CATALOG ---
+IN: Eco Bamboo Bottle
+OUT: {"primary_category": "Sustainable Living", "sub_category": "Eco-Friendly Kitchenware", "seo_tags": ["bamboo", "reusable", "eco-friendly", "water bottle", "sustainable"], "sustainability_filters": ["Plastic-Free", "Biodegradable"]}
+
+--- SUPPORT ---
+IN: I am very angry! Where is my order?
+OUT: [ESCALATE] I'm sorry to hear you're frustrated. I am transferring you to a human manager to resolve your order issue immediately.
